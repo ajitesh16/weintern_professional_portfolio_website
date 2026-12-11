@@ -1,6 +1,6 @@
-# Ajitesh Jain — Professional Portfolio
+# Ajitesh Jain — Professional Portfolio Website
 
-A responsive, multi-page personal portfolio built for the WeIntern Week 1 Professional Portfolio Website assignment.
+A responsive, multi-page personal portfolio built for the WeIntern Week 1's Task 1 - Professional Portfolio Website assignment.
 
 ## Pages
 - `index.html` — Home / professional hero
@@ -41,9 +41,6 @@ portfolio-website/
 │   └── style.css
 ├── js/
 │   └── script.js
-├── assets/
-│   ├── images/
-│   └── icons/
 └── screenshots/
 ```
 
@@ -57,14 +54,8 @@ portfolio-website/
 The contact form uses client-side HTML validation and opens a pre-filled email via `mailto:`. It does not send or store data on a server. A backend or form service would be needed for server-side submissions.
 
 ## Resume note
-The resume page is a concise portfolio summary based on available project and skill details. Before using it for a formal job application, add verified education dates, employment history, and any additional credentials. Use **Print / Save as PDF** to export the page.
+The resume page is a concise portfolio summary based on projects and skill details. Use **Print / Save as PDF** to export the page.
 
-## Screenshots required by the assignment
-Save screenshots in `screenshots/`:
-- `home-desktop.png` — full-page desktop homepage
-- `home-mobile.png` — mobile homepage
-- `projects-section.png` — projects page / filtering
-- `contact-page.png` — contact page and form
 
 ## Deployment — GitHub Pages
 1. Create a public GitHub repository named `portfolio-website`.
