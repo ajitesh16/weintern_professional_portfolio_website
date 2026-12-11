@@ -64,4 +64,5 @@ The resume page is a concise portfolio summary based on projects and skill detai
 4. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/(root)`, then Save.
 5. After deployment, add the live URL here and verify every page.
 
-**Live website:** Add your GitHub Pages URL after deployment.
+**Live website:**
+https://ajitesh16.github.io/weintern_professional_portfolio_website/
