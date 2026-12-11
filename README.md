@@ -74,9 +74,3 @@ Save screenshots in `screenshots/`:
 5. After deployment, add the live URL here and verify every page.
 
 **Live website:** Add your GitHub Pages URL after deployment.
-
-## Author
-Ajitesh Jain  
-Email: ajitesh.j16@gmail.com  
-GitHub: https://github.com/ajitesh16/  
-LinkedIn: https://www.linkedin.com/in/ajitesh-j-97a186455/
