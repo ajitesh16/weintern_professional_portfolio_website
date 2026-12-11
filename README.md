@@ -65,5 +65,5 @@ The resume page is a concise portfolio summary based on projects and skill detai
 5. After deployment, add the live URL here and verify every page.
 
 **Live website:**
-View My Portfolio
+View My Portfolio (deployed on GitHub Pages)
 https://ajitesh16.github.io/weintern_professional_portfolio_website/
