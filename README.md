@@ -1,34 +1,36 @@
-# Ajitesh Jain — Professional Portfolio Website
+# Professional Portfolio Website
 
-A responsive, multi-page personal portfolio built for the WeIntern Week 1's Task 1 - Professional Portfolio Website assignment.
+A modern, responsive and multi-page personal portfolio built for the WeIntern Week 1's Task 1 - Professional Portfolio Website assignment.
 
-## Pages
-- `index.html` — Home / professional hero
-- `about.html` — Profile summary, interests and approach
-- `skills.html` — Technology stack and certifications
-- `projects.html` — Project showcase with category filtering
-- `resume.html` — Resume summary with Print / Save as PDF
-- `blog.html` — Blog previews
-- `testimonials.html` — Honest testimonials placeholder (no fabricated endorsements)
-- `contact.html` — Email, GitHub, LinkedIn and validated contact form
+## 🎯 Objective
 
-## Features
-- Semantic HTML5 structure (`header`, `nav`, `main`, `section`, `article`, `footer`)
-- Responsive layouts using CSS Grid and Flexbox
-- Shared navigation and footer across pages
-- Dark/light theme toggle (preference saved in browser local storage)
-- Smooth scrolling and scroll-reveal animations
-- Project filtering by category
-- Contact form validation; prepares an email using the visitor's default email application
-- Visible keyboard focus states and reduced-motion support
-- Resume page supports browser Print / Save as PDF
+The objective of this project is to build a professional online presence through a responsive portfolio website. It provides a central platform to showcase my technical expertise, projects, experience, and contact information.
 
-## Tech stack
-HTML5, CSS3, Vanilla JavaScript, Google Fonts (Space Grotesk and DM Sans).
+## 🛠️ Tech Stack
 
-## Folder structure
+- **HTML5** – Website structure and content
+- **CSS3** – Styling, layouts, animations, and responsiveness
+- **JavaScript** – Interactive elements and dynamic functionality
+- **Git & GitHub** – Version control and project hosting
+- **GitHub Pages** – Website deployment
+
+## ✨ Features Implemented
+
+- Responsive navigation across different screen sizes.
+- Dedicated pages for About, Skills, Projects, Resume, Blog, Testimonials, and Contact.
+- Dark and light theme toggle.
+- Interactive project filtering.
+- Scroll-based reveal animations.
+- Resume printing and PDF saving functionality.
+- Contact section with email integration.
+- Responsive layouts for desktop, tablet, and mobile devices.
+- Accessibility-conscious design and reduced-motion support.
+
+## 📁 Project Structure
+
 ```text
-portfolio-website/
+weintern_professional_portfolio_website/
+│
 ├── index.html
 ├── about.html
 ├── skills.html
@@ -37,33 +39,57 @@ portfolio-website/
 ├── blog.html
 ├── testimonials.html
 ├── contact.html
+│
 ├── css/
 │   └── style.css
+│
 ├── js/
 │   └── script.js
-└── screenshots/
+│
+├── screenshots/
+│
+├── README.md
+└── .gitignore
 ```
 
-## Run locally
-1. Download or clone this repository.
-2. Open the folder in VS Code.
-3. Open `index.html` using the Live Server extension, or open it directly in a browser.
-4. Navigate through the shared menu to test all pages.
+## 🚀 Setup and Run Instructions
 
-## Contact form note
-The contact form uses client-side HTML validation and opens a pre-filled email via `mailto:`. It does not send or store data on a server. A backend or form service would be needed for server-side submissions.
+1. Clone the repository:
 
-## Resume note
-The resume page is a concise portfolio summary based on projects and skill details. Use **Print / Save as PDF** to export the page.
+   ```bash
+   git clone https://github.com/ajitesh16/weintern_professional_portfolio_website.git
+   ```
 
+2. Navigate to the project directory:
 
-## Deployment — GitHub Pages
-1. Create a public GitHub repository named `weintern_professional_portfolio_website`.
-2. Upload the contents of this folder to the repository root (not the enclosing parent folder).
-3. Open **Settings → Pages**.
-4. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/(root)`, then Save.
-5. After deployment, add the live URL here and verify every page.
+   ```bash
+   cd weintern_professional_portfolio_website
+   ```
 
-**Live website:**
-View My Portfolio (deployed on GitHub Pages)
-https://ajitesh16.github.io/weintern_professional_portfolio_website/
+3. Open `index.html` in your web browser.
+
+Alternatively, open the project folder in Visual Studio Code and use the Live Server extension.
+
+## 🌐 Live Project
+
+[View Portfolio Website](https://ajitesh16.github.io/weintern_professional_portfolio_website/)
+
+## 📸 Screenshots
+
+Screenshots of the portfolio website will be available in the `screenshots/` directory.
+
+| Screenshot |
+|---|
+| `desktop-homepage.png` | 
+| `mobile-homepage.png` | 
+| `projects-section.png` |
+| `contact-page.png` |
+
+## 👨‍💻 Author
+
+**Ajitesh Jain**
+
+- GitHub: [@ajitesh16](https://github.com/ajitesh16)
+---
+
+*Developed as part of the WeIntern Web Development Internship – Week 1 Assignment.*
