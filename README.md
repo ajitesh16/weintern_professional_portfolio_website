@@ -58,7 +58,7 @@ The resume page is a concise portfolio summary based on projects and skill detai
 
 
 ## Deployment — GitHub Pages
-1. Create a public GitHub repository named `portfolio-website`.
+1. Create a public GitHub repository named `weintern_professional_portfolio_website`.
 2. Upload the contents of this folder to the repository root (not the enclosing parent folder).
 3. Open **Settings → Pages**.
 4. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/(root)`, then Save.
